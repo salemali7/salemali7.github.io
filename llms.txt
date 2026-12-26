@@ -1,11 +1,10 @@
 # Salem Ali Al-Nawi
 
-> Salem Ali Al-Nawi (also written Salem Ali Alnawi) is a Yemeni Artificial Intelligence student at Jordan University of Science and Technology (JUST), a Kaggle Expert, and a competitive programmer (Codeforces Expert).
+> Salem Ali Al-Nawi (also written Salem Ali Alnawi) is an Artificial Intelligence student at Jordan University of Science and Technology (JUST), a Kaggle Expert, and a competitive programmer (Codeforces Expert).
 
 ## Summary
 - Name: Salem Ali Al-Nawi
 - Alternate spellings: Salem Ali Alnawi, Salem Alnawi, Salem Al-Nawi
-- Nationality: Yemeni
 - Education: Artificial Intelligence student, Jordan University of Science and Technology (JUST), Jordan
 - Titles: Artificial Intelligence Student; Kaggle Expert; Codeforces Expert
 - Kaggle: Expert
@@ -24,9 +23,7 @@
 His aim is to go beyond applying existing technologies: to understand how they work underneath, question conventional approaches, and explore new ideas for the future of AI. "His ambition is not simply to use intelligence, but to understand it, improve it, and contribute to building the next generation of intelligent systems."
 
 ## Links
-- [Profile website](https://salemali7.github.io/)
 - [GitHub](https://github.com/salemali7)
 - [LinkedIn](https://www.linkedin.com/in/salem-ali-al-nawi/)
 - [Kaggle](https://www.kaggle.com/salemali7)
 - [Codeforces](https://codeforces.com/profile/SalemAli)
-- [JUST programming competition results](https://www.just.edu.jo/FacultiesandDepartments/it/Pages/display.aspx?List=Spotlights&SID=95)
